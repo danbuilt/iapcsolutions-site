@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://iapcsolutions.com/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ask Dan. Iowa PC Solutions, Ankeny, Iowa">
+<meta property="og:image:alt" content="Ask Dan. AI help, websites and computer repair from Iowa PC Solutions in Ankeny, with a photo of Dan">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -27,146 +27,185 @@
  "image": "https://iapcsolutions.com/share.png",
  "description": "Iowa PC Solutions is Dan, a developer in Ankeny, Iowa, offering AI help and training, websites and hosting, custom software and computer repair.",
  "foundingDate": "2007",
- "founder": {
-  "@type": "Person",
-  "name": "Dan"
- },
- "address": {
-  "@type": "PostalAddress",
-  "addressLocality": "Ankeny",
-  "addressRegion": "IA",
-  "addressCountry": "US"
- },
+ "founder": {"@type": "Person", "name": "Dan", "image": "https://iapcsolutions.com/dan.jpg"},
+ "address": {"@type": "PostalAddress", "addressLocality": "Ankeny", "addressRegion": "IA", "addressCountry": "US"},
  "areaServed": [
-  {
-   "@type": "City",
-   "name": "Ankeny, Iowa"
-  },
-  {
-   "@type": "City",
-   "name": "Des Moines, Iowa"
-  }
+  {"@type": "City", "name": "Ankeny, Iowa"},
+  {"@type": "City", "name": "Des Moines, Iowa"}
  ],
  "makesOffer": [
-  {
-   "@type": "Offer",
-   "itemOffered": {
-    "@type": "Service",
-    "name": "AI help and training",
-    "description": "Putting AI to work on everyday jobs for local businesses, and teaching owners and staff how to use it."
-   }
-  },
-  {
-   "@type": "Offer",
-   "itemOffered": {
-    "@type": "Service",
-    "name": "Websites and hosting",
-    "description": "Building, hosting and repairing websites for local businesses."
-   }
-  },
-  {
-   "@type": "Offer",
-   "itemOffered": {
-    "@type": "Service",
-    "name": "Custom software and consulting",
-    "description": "WordPress plugins, online store features and connections between business systems."
-   }
-  },
-  {
-   "@type": "Offer",
-   "itemOffered": {
-    "@type": "Service",
-    "name": "Computer repair",
-    "description": "Computer repair in the Des Moines area."
-   }
-  }
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI help and training", "description": "Putting AI to work on everyday jobs for local businesses, and teaching owners and staff how to use it."}},
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Websites and hosting", "description": "Building, hosting and repairing websites for local businesses."}},
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom software and consulting", "description": "WordPress plugins, online store features and connections between business systems."}},
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Computer repair", "description": "Computer repair in the Des Moines area."}}
  ]
 }
 </script>
 <style>
-:root{--ink:#2b2140;--soft:#5d5570;--page:#fff;--metal:#cfd3da;--edge:#a9afba;--purple:#6b4596;--green:#2f8f63}
+/* Each topic takes the color of a port on the back of an old PC. An open question is a port with something plugged in. */
+:root{--ink:#2b2140;--soft:#5d5570;--purple:#6b4596;--line:#d9d6e0;--ai:#6b4596;--web:#2c5aa0;--repair:#237a52;--soft-ware:#a8446a;--dan:#5d5570}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.6 "Trebuchet MS","Lucida Grande","Segoe UI",sans-serif}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-.panel{background:var(--metal);border-bottom:4px solid var(--edge)}
-.panel svg{display:block;width:100%;max-width:62rem;height:auto;margin:0 auto;padding:1.25rem 1.5rem}
-.intro{padding-top:3.5rem;padding-bottom:3.5rem}
-h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.08;letter-spacing:-.025em;margin:0 0 1.25rem;max-width:15em;text-wrap:balance}
-h2{font-size:1.35rem;line-height:1.3;margin:0 0 .4rem}
-p{margin:0 0 1rem;max-width:38rem}
-.intro p{font-size:1.2rem}
+body{margin:0;color:var(--ink);background:#fff;font:1.0625rem/1.6 "Trebuchet MS","Lucida Grande","Segoe UI",sans-serif}
 a{color:var(--purple);text-underline-offset:.18em}
 a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.button{display:inline-block;margin-top:.5rem;padding:.75rem 1.3rem;background:var(--purple);color:#fff;font-weight:700;text-decoration:none;border-radius:4px}
-.button:hover{background:var(--ink)}
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3.5rem;padding-bottom:4rem}
-.work p{margin-bottom:.5rem}
-.contact{background:var(--ink);color:#fff;padding:3rem 0}
-.contact a{color:#fff;font-weight:700}
-.contact p:last-child{margin:0;color:#d5cfe2}
-@media(max-width:40rem){.work{grid-template-columns:1fr;gap:2rem}.intro{padding-top:2.25rem;padding-bottom:2.5rem}.panel svg{padding:.9rem 1rem}}
+:focus-visible{outline:3px solid var(--repair);outline-offset:4px}
+p{margin:0 0 1rem;max-width:36rem}
+
+.dan{background:var(--purple);color:#fff;padding:2.5rem 1.5rem}
+.dan :focus-visible{outline-color:#fff}
+.name{margin:0;font-weight:700}
+h1{font-size:clamp(4rem,19vw,5.5rem);line-height:.92;letter-spacing:-.04em;margin:1.25rem 0 1.5rem}
+.photo{display:block;width:7rem;height:7rem;margin-top:1.75rem;border-radius:50%;object-fit:cover}
+.dan .lead{font-size:1.2rem;line-height:1.5;margin-bottom:1.5rem}
+.button{display:inline-block;padding:.8rem 1.4rem;background:#fff;color:var(--ink);font-weight:700;text-decoration:none;border-radius:4px}
+.button:hover{background:var(--ink);color:#fff}
+
+main{padding:2.5rem 1.5rem 3rem}
+section{margin-bottom:2.75rem}
+section:last-child{margin-bottom:0}
+h2{font-size:1rem;line-height:1.4;margin:0 0 .25rem;color:var(--c)}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+h3{font-size:clamp(1.3rem,2.3vw,1.75rem);line-height:1.25;letter-spacing:-.015em;margin:0;text-wrap:balance}
+summary:hover h3{color:var(--c)}
+.port{flex:none;width:1.75rem;height:1.75rem;margin-top:.12rem;border-radius:50%;border:.38rem solid var(--c);background:var(--ink);transition:background .15s}
+details[open] .port{background:#fff;box-shadow:inset 0 0 0 .16rem #fff,inset 0 0 0 1rem var(--c)}
+.answer{padding:0 0 1.5rem 2.75rem}
+.answer p:last-child{margin:0}
+.answer a{font-weight:700;color:var(--c)}
+
+footer{background:var(--ink);color:#fff;padding:2.5rem 1.5rem}
+footer a{color:#fff;font-weight:700}
+footer p:last-child{margin:0;color:#d5cfe2}
+
+@media(min-width:60rem){
+  .page{display:grid;grid-template-columns:minmax(24rem,2fr) 3fr}
+  .dan{padding:0}
+  .dan>div{position:sticky;top:0;height:100vh;min-height:44rem;padding:3rem 3.5rem;display:flex;flex-direction:column;align-items:flex-start}
+  .photo{width:clamp(8rem,22vh,13rem);height:auto;margin-top:auto}
+  h1{font-size:clamp(5.5rem,9.4vw,8.5rem);margin:1.5rem 0 1.75rem}
+  .dan .lead{margin-bottom:2rem}
+  main{padding:3rem 4.5rem 4rem;max-width:54rem}
+  footer{padding:2.5rem 3.5rem}
+}
+@media(prefers-reduced-motion:reduce){.port{transition:none}}
 </style>
 </head>
 <body>
-<div class="panel" aria-hidden="true">
-<svg viewBox="0 0 900 96" xmlns="http://www.w3.org/2000/svg">
-  <!-- The back of a desktop PC, in the standard connector colors -->
-  <g stroke="#2b2140" stroke-opacity=".35" stroke-width="2">
-    <circle cx="48" cy="48" r="34" fill="#2f8f63"/><circle cx="136" cy="48" r="34" fill="#6b4596"/>
-    <path d="M200 20h196l-14 56H214z" fill="#2c5aa0"/>
-    <rect x="428" y="12" width="68" height="30" fill="#eef0f3"/><rect x="428" y="54" width="68" height="30" fill="#eef0f3"/>
-    <rect x="528" y="12" width="84" height="72" fill="#eef0f3"/>
-    <circle cx="672" cy="48" r="25" fill="#5fa8d8"/><circle cx="752" cy="48" r="25" fill="#7fb539"/><circle cx="832" cy="48" r="25" fill="#e08aa6"/>
-  </g>
-  <g fill="#2b2140">
-    <circle cx="48" cy="48" r="23"/><circle cx="136" cy="48" r="23"/>
-    <rect x="436" y="28" width="52" height="8"/><rect x="436" y="70" width="52" height="8"/>
-    <path d="M542 74V38h12V26h32v12h12v36z"/>
-    <circle cx="672" cy="48" r="11"/><circle cx="752" cy="48" r="11"/><circle cx="832" cy="48" r="11"/>
-  </g>
-  <g fill="#cfd3da">
-    <g id="p"><circle cx="38" cy="38" r="3"/><circle cx="58" cy="38" r="3"/><circle cx="33" cy="51" r="3"/><circle cx="63" cy="51" r="3"/><circle cx="41" cy="61" r="3"/><circle cx="55" cy="61" r="3"/><rect x="44" y="44" width="8" height="8"/></g>
-    <use href="#p" x="88"/>
-  </g>
-  <g fill="#17305a">
-    <circle cx="238" cy="34" r="4"/><circle cx="268" cy="34" r="4"/><circle cx="298" cy="34" r="4"/><circle cx="328" cy="34" r="4"/><circle cx="358" cy="34" r="4"/>
-    <circle cx="238" cy="48" r="4"/><circle cx="268" cy="48" r="4"/><circle cx="298" cy="48" r="4"/><circle cx="328" cy="48" r="4"/><circle cx="358" cy="48" r="4"/>
-    <circle cx="238" cy="62" r="4"/><circle cx="268" cy="62" r="4"/><circle cx="298" cy="62" r="4"/><circle cx="328" cy="62" r="4"/><circle cx="358" cy="62" r="4"/>
-  </g>
-</svg>
-</div>
-<main>
-  <section class="wrap intro">
-    <h1>Ask Dan.</h1>
-    <p>Got a slow computer, a broken website, or busywork that AI could take off your plate? I’m Dan, and I run Iowa PC Solutions in Ankeny. I’ve been helping people around Des Moines with their tech since 2007.</p>
-    <a class="button" href="mailto:dan@iapcsolutions.com">Email Dan</a>
-  </section>
-  <section class="wrap work" aria-label="What I do">
+<div class="page">
+  <header class="dan">
     <div>
+      <p class="name">Iowa PC Solutions, Ankeny, Iowa</p>
+      <img class="photo" src="/dan.jpg" width="480" height="480" alt="Dan, who runs Iowa PC Solutions">
+      <h1>Ask Dan.</h1>
+      <p class="lead">I’m Dan. I’ve been helping people in Ankeny and around Des Moines with their tech since 2007: computers, websites, and now AI. Find your question, or send me a new one.</p>
+      <a class="button" href="mailto:dan@iapcsolutions.com">Email Dan</a>
+    </div>
+  </header>
+
+  <main>
+    <section style="--c:var(--ai)">
       <h2>AI help and training for local businesses</h2>
-      <p>I help local businesses put AI to work on everyday jobs, and I teach you and your staff how to use it. Tell me which task eats your week, and I’ll tell you whether AI is a good fit for it.</p>
-    </div>
-    <div>
+      <details open>
+        <summary><span class="port"></span><h3>Can AI answer my phone when I’m with a customer?</h3></summary>
+        <div class="answer">
+          <p>It can answer common questions and take bookings. It works best when most callers want the same few things. Tell me what people call you about, and I’ll tell you whether it’s a good fit.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Can%20AI%20answer%20my%20phone%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>What could AI take off my plate?</h3></summary>
+        <div class="answer">
+          <p>Look for work that’s repetitive, mostly words, and easy for you to check: first drafts of emails, meeting notes, sorting requests. Tell me which task eats your week, and I’ll tell you if AI is the right tool for it.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=What%20could%20AI%20take%20off%20my%20plate%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>How do I get my staff using AI?</h3></summary>
+        <div class="answer">
+          <p>Start with one job they already dislike. I’ll show them how to do it with AI, using your real work, and cover what should never be pasted into it.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=AI%20training%20for%20my%20staff">Ask Dan about this</a></p>
+        </div>
+      </details>
+    </section>
+
+    <section style="--c:var(--web)">
       <h2>Websites and hosting</h2>
-      <p>I build and host websites for local businesses. If you already have a site that’s broken, slow or out of date, I can work on that too.</p>
-    </div>
-    <div>
+      <details>
+        <summary><span class="port"></span><h3>Can you fix the website my nephew built?</h3></summary>
+        <div class="answer">
+          <p>Yes, and I won’t tell him. I repair sites that are broken, slow or out of date. If starting over would cost you less, I’ll say so.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Can%20you%20fix%20my%20website%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>Can you build me a site and look after it?</h3></summary>
+        <div class="answer">
+          <p>Yes. I build and host websites for local businesses, so there’s one person to ask when something needs changing.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=I%20need%20a%20website">Ask Dan about this</a></p>
+        </div>
+      </details>
+    </section>
+
+    <section style="--c:var(--repair)">
+      <h2>Computer repair in Ankeny and Des Moines</h2>
+      <details>
+        <summary><span class="port"></span><h3>Can you fix my computer?</h3></summary>
+        <div class="answer">
+          <p>If you’re in Ankeny or the Des Moines area, tell me what it’s doing. I’ll tell you whether I can fix it and what the repair would cost.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Can%20you%20fix%20my%20computer%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>Why is my computer so slow?</h3></summary>
+        <div class="answer">
+          <p>Often it’s an old hard drive, too little memory, or too many programs starting at once. Those can usually be fixed for less than a new computer. If yours isn’t worth fixing, I’ll tell you.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Why%20is%20my%20computer%20so%20slow%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+    </section>
+
+    <section style="--c:var(--soft-ware)">
       <h2>Custom software and consulting</h2>
-      <p>I build WordPress plugins, online store features and connections between the systems you use. My plugins have sold more than 3,800 copies, and the service behind one of them has delivered over 25 million barcode images for stores around the world.</p>
-    </div>
-    <div>
-      <h2>Computer repair around Des Moines</h2>
-      <p>If you’re in the Des Moines area and your computer is acting up, email me what it’s doing. I’ll tell you whether I can help and what it would cost.</p>
-    </div>
-  </section>
-</main>
-<footer class="contact">
-  <div class="wrap">
-    <p>Write to <a href="mailto:dan@iapcsolutions.com">dan@iapcsolutions.com</a>. It comes straight to me.</p>
-    <p>If I already host your website or manage your domain, nothing has changed. Use the same address.</p>
-    <p>Iowa PC Solutions, Ankeny, Iowa</p>
-  </div>
+      <details>
+        <summary><span class="port"></span><h3>Can you get two programs to talk to each other?</h3></summary>
+        <div class="answer">
+          <p>Often, yes. I build connections between systems, features for online stores, and WordPress plugins. My plugins have sold more than 3,800 copies, and the service behind one of them has delivered over 25 million barcode images for stores around the world.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Connecting%20two%20programs">Ask Dan about this</a></p>
+        </div>
+      </details>
+    </section>
+
+    <section style="--c:var(--dan)">
+      <h2>Working with me</h2>
+      <details>
+        <summary><span class="port"></span><h3>Where are you?</h3></summary>
+        <div class="answer">
+          <p>I’m in Ankeny, Iowa, and I work with people and businesses around Des Moines. Website, software and AI work can often be done online, wherever you are.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=Can%20you%20help%20me%20where%20I%20am%3F">Ask Dan about this</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>What will it cost?</h3></summary>
+        <div class="answer">
+          <p>It depends on the job. Tell me what’s going on, and I’ll give you a price before I start.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=What%20would%20this%20cost%3F">Ask Dan for a price</a></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="port"></span><h3>Do you still host my website?</h3></summary>
+        <div class="answer">
+          <p>If I hosted your site or managed your domain before, nothing has changed. Write to me at the same address.</p>
+          <p><a href="mailto:dan@iapcsolutions.com?subject=My%20website%20hosting">Ask Dan about this</a></p>
+        </div>
+      </details>
+    </section>
+  </main>
+</div>
+<footer>
+  <p>Didn’t see your question? Write to <a href="mailto:dan@iapcsolutions.com">dan@iapcsolutions.com</a>. It comes straight to me.</p>
+  <p>Iowa PC Solutions, Ankeny, Iowa</p>
 </footer>
 </body>
 </html>
