@@ -91,6 +91,25 @@ footer p:last-child{margin:0;color:#d5cfe2}
 }
 @media(prefers-reduced-motion:reduce){.port{transition:none}}
 </style>
+<script>
+// Google Analytics: counts visits, opened questions and email clicks. Live site only, ad features off.
+if (/^(www\.)?iapcsolutions\.com$/.test(location.hostname)) {
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2MC4TB2PBE', {allow_google_signals: false, allow_ad_personalization_signals: false});
+  var ga = document.createElement('script');
+  ga.async = true;
+  ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-2MC4TB2PBE';
+  document.head.appendChild(ga);
+  document.addEventListener('click', function (e) {
+    var item = e.target.closest('details'), link = e.target.closest('a[href^="mailto:"]');
+    var question = item ? item.querySelector('h3').textContent : 'General';
+    if (link) gtag('event', 'email_click', {question: question});
+    else if (e.target.closest('summary') && !item.open) gtag('event', 'question_open', {question: question});
+  });
+}
+</script>
 </head>
 <body>
 <div class="page">
@@ -206,6 +225,7 @@ footer p:last-child{margin:0;color:#d5cfe2}
 <footer>
   <p>Didn’t see your question? Write to <a href="mailto:dan@iapcsolutions.com">dan@iapcsolutions.com</a>. It comes straight to me.</p>
   <p>Iowa PC Solutions, Ankeny, Iowa</p>
+  <p>I use Google Analytics to see how many people visit and what they click. It uses cookies. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a></p>
 </footer>
 </body>
 </html>
